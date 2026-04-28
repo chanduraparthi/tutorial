@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+aside {
+  width: 250px;
+  background: #f4f4f4;
+  height: 100vh;
+  padding: 15px;
+}
+
+aside h2 {
+  margin-top: 20px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+aside li:hover {
+  background: #ddd;
+}
+
+/* Content */
+main {
+  flex: 1;
+  padding: 20px;
+}

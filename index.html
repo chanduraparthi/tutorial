@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Dev Learning App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Learn HTML, CSS & JavaScript</h1>
+</header>
+
+<div class="container">
+
+  <aside>
+
+    <!-- HTML -->
+    <h2>HTML</h2>
+    <ul>
+      <li onclick="loadContent('html-headings')">Headings</li>
+      <li onclick="loadContent('html-paragraph')">Paragraph</li>
+      <li onclick="loadContent('html-links')">Links</li>
+      <li onclick="loadContent('html-images')">Images</li>
+      <li onclick="loadContent('html-lists')">Lists</li>
+      <li onclick="loadContent('html-tables')">Tables</li>
+      <li onclick="loadContent('html-forms')">Forms</li>
+      <li onclick="loadContent('html-input')">Input Types</li>
+      <li onclick="loadContent('html-div')">Div & Span</li>
+      <li onclick="loadContent('html-semantic')">Semantic Tags</li>
+    </ul>
+
+    <!-- CSS -->
+    <h2>CSS</h2>
+    <ul>
+      <li onclick="loadContent('css-colors')">Colors</li>
+      <li onclick="loadContent('css-selectors')">Selectors</li>
+      <li onclick="loadContent('css-box')">Box Model</li>
+      <li onclick="loadContent('css-margin')">Margin & Padding</li>
+      <li onclick="loadContent('css-display')">Display</li>
+      <li onclick="loadContent('css-position')">Position</li>
+      <li onclick="loadContent('css-flexbox')">Flexbox</li>
+      <li onclick="loadContent('css-grid')">Grid</li>
+      <li onclick="loadContent('css-animation')">Animation</li>
+      <li onclick="loadContent('css-media')">Media Queries</li>
+    </ul>
+
+    <!-- JavaScript -->
+    <h2>JavaScript</h2>
+    <ul>
+      <li onclick="loadContent('js-variables')">Variables</li>
+      <li onclick="loadContent('js-datatypes')">Data Types</li>
+      <li onclick="loadContent('js-operators')">Operators</li>
+      <li onclick="loadContent('js-conditions')">Conditions</li>
+      <li onclick="loadContent('js-loops')">Loops</li>
+      <li onclick="loadContent('js-functions')">Functions</li>
+      <li onclick="loadContent('js-arrays')">Arrays</li>
+      <li onclick="loadContent('js-objects')">Objects</li>
+      <li onclick="loadContent('js-dom')">DOM</li>
+      <li onclick="loadContent('js-events')">Events</li>
+    </ul>
+
+  </aside>
+
+  <main id="content">
+    <h2>Welcome 👋</h2>
+    <p>Select any topic from the left.</p>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
